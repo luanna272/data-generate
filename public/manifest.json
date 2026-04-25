@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "QA Data Generator",
+  "version": "1.0.0",
+  "description": "Generate QA testing data quickly",
+  "action": {
+    "default_popup": "index.html"
+  },
+  "permissions": ["storage"]
+}
